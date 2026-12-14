@@ -15,6 +15,8 @@ KJXQZ
 Quickstart
 ----------
 
+`KJXQZ`_ supports Python 3.11 through 3.15.
+
 Installing `KJXQZ`_ is simple with `pip <https://pypi.org/project/pip/>`_::
 
     $ pip install kjxqz
