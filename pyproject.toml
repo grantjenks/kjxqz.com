@@ -9,7 +9,7 @@ description = "Word list and anagram solver tools."
 readme = "README.rst"
 license = "Apache-2.0"
 authors = [{ name = "Grant Jenks", email = "contact@grantjenks.com" }]
-requires-python = ">=3.11"
+requires-python = ">=3.10"
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
@@ -99,7 +99,7 @@ cmd = "git push dokku main:main"
 sequence = ["deploy-origin", "deploy-tags", "deploy-dokku"]
 
 [tool.ruff]
-target-version = "py311"
+target-version = "py310"
 line-length = 88
 extend-exclude = ["env311", "build", "dist"]
 exclude = [".tox", ".venv", "docs/_build"]
