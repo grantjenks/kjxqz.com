@@ -15,16 +15,16 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.14'
+          python-version: '3.15'
 
       - name: Set up uv
         uses: astral-sh/setup-uv@v4
 
       - name: Install dependencies
-        run: uv sync --extra dev
+        run: uv sync --locked --extra dev
 
       - name: Build distributions
-        run: uv run poe build-dist
+        run: uv run --locked --extra dev poe build-dist
 
       - name: Upload artifacts
         uses: actions/upload-artifact@v4
