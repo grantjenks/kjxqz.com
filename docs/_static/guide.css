@@ -1,0 +1,4 @@
+/* Wrap long function signatures between arguments on narrow screens. */
+.sig-param {
+    display: inline-block;
+}

@@ -48,7 +48,8 @@ Search from the command line::
 Development
 -----------
 
-Install `uv <https://docs.astral.sh/uv/>`_ and sync dev dependencies::
+Use Python 3.11 or later to build the documentation. Install
+`uv <https://docs.astral.sh/uv/>`_ and sync dev dependencies::
 
     $ uv sync --extra dev
 
@@ -76,7 +77,7 @@ References
 
 - `Reference`_
 
-.. _`Reference`: https://www.grantjenks.com/docs/kjxqz/reference.html
+.. _`Reference`: https://grantjenks.com/docs/kjxqz/reference.html
 
 Useful Links
 ------------
@@ -86,7 +87,7 @@ Useful Links
 - `KJXQZ at Github`_
 - `KJXQZ Issue Tracker`_
 
-.. _`KJXQZ Documentation`: https://www.grantjenks.com/docs/kjxqz/
+.. _`KJXQZ Documentation`: https://grantjenks.com/docs/kjxqz/
 .. _`KJXQZ at PyPI`: https://pypi.org/project/kjxqz/
 .. _`KJXQZ at Github`: https://github.com/grantjenks/kjxqz.com
 .. _`KJXQZ Issue Tracker`: https://github.com/grantjenks/kjxqz.com/issues
